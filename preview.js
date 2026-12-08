@@ -74,7 +74,7 @@
   scene.src = 'assets/scene-wu-mountain.webp';
 
   var CARD = {
-    name: useName('태산냥'),
+    name: '태산냥',
     hanja: '戊土 · 큰 산',
     h1: ['남의 말은 담아도,', '제 길은 스스로 정해요'],
     bomb: '끄덕인 건 귀였지, 마음은 아니었구나.',
@@ -82,8 +82,6 @@
     counts: '木 1 · 火 1 · 土 4 · 金 1 · 水 1',
     bar: [[1, '#26694E'], [1, '#C93B2B'], [4, '#C98821'], [1, '#8C867C'], [1, '#1D2228']]
   };
-  function useName(n) { return n; }
-
   var PAPER = '#F7F1E4', INK = '#1E1A17', RED = '#B5342A', INK3 = '#6F6254';
   var SANS = '"Paperlogy", -apple-system, "Apple SD Gothic Neo", sans-serif';
   var HANJA = '"Song Myung", "AppleMyungjo", serif';

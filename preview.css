@@ -1078,6 +1078,7 @@ details > p, details > .chart__cap, details > .chart__note { margin-top: 12px; f
   position: absolute;
   inset: 0;
   background: rgba(30, 26, 23, .55);
+  -webkit-backdrop-filter: blur(1.5px);
   backdrop-filter: blur(1.5px);
 }
 .modal__sheet {
