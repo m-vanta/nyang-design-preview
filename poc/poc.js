@@ -291,6 +291,9 @@
         ? '상대 ' + esc(s.partner.name) + ' · ' + esc(s.partner.type.name) + ' — ' + esc(s.partner.line)
         : '상대를 아직 올리지 않아 이 장은 비어 있어요.']));
 
+    entries.push(chapter('별첨', '엔진 분석 사실 — 유료 풀이에 쓸 수 있는 재료',
+      'analysis/1.0 · 판정 없음(사실만)', [analysisHtml(s.analysis)]));
+
     $('#poc-paid').innerHTML = entries.join('');
     $('#poc-seallist').innerHTML = [
       '01 타고난 기질과 성향', '02 오행의 자리', '03 십성의 자리',
@@ -311,9 +314,29 @@
       paras.map(function (p) { return '<p>' + p + '</p>'; }).join('') + '</details>';
   }
   function gap(no, title, why, need) {
-    return '<details class="entry"><summary><b>' + esc(no) + '</b> ' + esc(title) + '<em>엔진 미구현</em></summary>' +
+    return '<details class="entry" open><summary><b>' + esc(no) + '</b> ' + esc(title) + '<em>엔진 미구현</em></summary>' +
       '<p>' + esc(why) + '</p><p class="cut">' + esc(need) + '</p></details>';
   }
+  function analysisHtml(a) {
+    var wx = T.ELEMS.map(function (e) { return T.ELEM_KO[e] + ' ' + a.monthCommand.wangXiang[e]; }).join(' · ');
+    var dr = a.deukryeong, dj = a.deukji;
+    var lines = [
+      '월지 ' + a.monthCommand.branch + ' · ' + a.monthCommand.monthType + ' · 계절 ' + a.monthCommand.season +
+        ' · 절입에서 ' + (a.monthCommand.daysFromTerm == null ? '—' : a.monthCommand.daysFromTerm + '일') + ' 지남(참고값)',
+      '왕상휴수사: ' + wx,
+      '득령 판독 4종: 오행 생조 ' + (dr.byElementCycle.supported ? 'O' : 'X') + ' / 계절 ' + dr.bySeasonRank.rank +
+        ' / 12운성 ' + dr.byStage.stage + ' / 본기 십성 ' + dr.byMainQiTenGod.tenGod + ' — 합산하지 않음',
+      '득지: 오행 생조 ' + (dj.byElementCycle.supported ? 'O' : 'X') + ' / 12운성 ' + dj.byStage.stage +
+        ' / 일지 통근 ' + (dj.rootGrade.value || '없음'),
+      '통근 ' + a.roots.length + '개' + (a.roots.length ? ' (' + a.roots.map(function (r) { return r.pillar + ' ' + r.stem + ' ' + r.rootGrade; }).join(', ') + ')' : ''),
+      '합충: ' + ((a.hapchong || []).length ? a.hapchong.map(function (h) { return h.kind + ' ' + h.chars.join(''); }).join(' · ') : '없음'),
+      '격 후보: ' + a.geokguk.candidates.map(function (c) { return c.god || c.id; }).join(' · ') +
+        ' — 일치 ' + a.geokguk.agreement + ', 확정하지 않음(decided=false)'
+    ];
+    return lines.map(function (l) { return esc(l); }).join('<br>') +
+      '<br><small>analysis.js lint 결과: ' + (A.lint(a).length ? A.lint(a).join(', ') : '금지 키 0건') + '</small>';
+  }
+
   function flowParagraph(period, year, name) {
     var dw = period.daewoon;
     var txt = year + '년 기준 세운은 ' + period.seun.hanja + '(' + period.seun.ko + ')이고, 천간은 일간에게 ' +
@@ -497,9 +520,9 @@
     }
     state.s = s;
     s.partner = partnerOf(s);
-    scene.src = $('#poc-scene').src;
 
     renderOpening(s);
+    scene.src = $('#poc-scene').src;
     renderBomb(s);
     renderTraits(s);
     renderChart(s);
