@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#FBF7EC">
+<title>냥도사의 천기누설 · 엔진 연동 확인 (v1.3 화면)</title>
+<meta name="description" content="냥도사 운영 엔진(nyang-saju)을 v1.3 결과 화면 구조에 연결한 내부 검증용 페이지. 고정 원고가 아니라 분석 결과 데이터로 그립니다.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/Paperlogy-4Regular.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="../fonts/Paperlogy-8ExtraBold.woff2">
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../preview.css?v=1.3">
+<style>
+  /* 연동 확인 페이지에만 쓰는 입력 폼. 1.3 화면(main)의 CSS는 건드리지 않는다. */
+  .poc-form { margin: 18px 0 8px; padding: 14px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+  .poc-form__row { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: flex-end; margin: 0 0 10px; font-size: 12px; color: var(--ink-3); }
+  .poc-form__row label { display: flex; flex-direction: column; gap: 4px; font-size: 12px; letter-spacing: .02em; flex: 1 1 130px; min-width: 0; }
+  .poc-form input, .poc-form select {
+    font: inherit; font-size: 14px; color: var(--ink); background: transparent;
+    border: 1px solid var(--rule-3); border-radius: 0; padding: 6px 8px; min-height: 34px;
+    box-sizing: border-box; width: 100%; max-width: 100%;
+  }
+  .poc-form input[type="date"] { min-width: 150px; }
+  .poc-form__row .seg__btn { flex: none; }
+  .poc-form__state { font-size: 12px; color: var(--ink-3); }
+  .poc-form__hint { margin: 4px 0 0; font-size: 12px; line-height: 1.6; color: var(--ink-3); }
+  .entry > p small { font-size: 12px; color: var(--ink-3); }
+  .entry .cut { margin-top: 6px; font-size: 14px; color: var(--ink-3); }
+</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F5EFE2'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="emblem" viewBox="0 0 100 100">
+    <g fill="currentColor">
+      <ellipse cx="50" cy="23" rx="14" ry="16"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(45 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(90 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(135 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(225 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(270 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(315 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="8" fill="#FBF7EC"/>
+  </symbol>
+  <symbol id="plum" viewBox="0 0 64 64">
+    <g fill="currentColor">
+      <circle cx="32" cy="15" r="7"/><circle cx="48" cy="27" r="7"/><circle cx="42" cy="46" r="7"/>
+      <circle cx="22" cy="46" r="7"/><circle cx="16" cy="27" r="7"/>
+    </g>
+    <circle cx="32" cy="32" r="4.6" fill="#FBF7EC"/>
+  </symbol>
+</svg>
+
+<div class="frame" aria-hidden="true"><i class="frame__outer"></i><i class="frame__inner"></i></div>
+<div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
+
+<main>
+
+  <header class="masthead">
+    <svg class="masthead__mark" aria-hidden="true"><use href="#emblem"/></svg>
+    <p class="masthead__brand">냥도사의 천기누설<small>엔진 연동 확인 · v1.3 화면</small></p>
+    <span class="seal seal--head" aria-label="천기 인장">天機</span>
+  </header>
+
+  <p class="notice">내부 검증용 연동 페이지예요. 고정 원고 대신 운영 엔진이 계산한 명식과 규칙 선택 문장으로 이 화면을 그립니다. 엔진이 만들지 못하는 장은 ‘미구현’으로 비워 두었어요.</p>
+
+  <form class="poc-form" id="poc-form" aria-label="출생 정보 입력">
+    <p class="poc-form__row">
+      <label>이름 <input id="f-name" name="name" type="text" value="도윤" maxlength="12" autocomplete="off"></label>
+      <label>생년월일 <input id="f-date" name="date" type="date" value="1991-07-21" required></label>
+    </p>
+    <p class="poc-form__row">
+      <label>태어난 시
+        <select id="f-hour" name="hour">
+          <option value="">모름</option>
+          <option value="0">자시 23:00~00:59</option>
+          <option value="1">축시 01:00~02:59</option>
+          <option value="2">인시 03:00~04:59</option>
+          <option value="3">묘시 05:00~06:59</option>
+          <option value="4">진시 07:00~08:59</option>
+          <option value="5">사시 09:00~10:59</option>
+          <option value="6">오시 11:00~12:59</option>
+          <option value="7">미시 13:00~14:59</option>
+          <option value="8">신시 15:00~16:59</option>
+          <option value="9" selected>유시 17:00~18:59</option>
+          <option value="10">술시 19:00~20:59</option>
+          <option value="11">해시 21:00~22:59</option>
+        </select>
+      </label>
+      <label>성별
+        <select id="f-gender" name="gender">
+          <option value="여성">여성</option>
+          <option value="남성">남성</option>
+        </select>
+      </label>
+    </p>
+    <p class="poc-form__row"><button type="submit" class="seg__btn is-on">이 명식으로 그리기</button><span id="f-state" class="poc-form__state"></span></p>
+    <p class="poc-form__hint">대운은 성별과 대운수로 방향이 갈려요. 엔진은 출생 시각을 시진 가운데값(예: 오시 12:30)으로 계산합니다.</p>
+  </form>
+
+  <!-- ================= 一 · 팔자 고양이 ================= -->
+  <section class="opening" id="opening" aria-labelledby="title-opening">
+    <p class="folio"><span>팔자 고양이 · 엔진 계산</span><b id="poc-hanja">—</b></p>
+
+    <figure class="plate">
+      <img id="poc-scene" src="../assets/scene-wu-mountain.webp" width="900" height="1125" alt="">
+      <figcaption><span id="poc-cap-left">팔자</span><span id="poc-cap-right">—</span></figcaption>
+    </figure>
+
+    <p class="catname"><span id="poc-cat">—</span> <span id="poc-cat-sub"></span></p>
+    <h1 id="title-opening"><span id="poc-core">—</span></h1>
+    <p class="lead" id="poc-lead"></p>
+
+    <ul class="chips" id="poc-chips" aria-label="이 명식의 요약"></ul>
+
+    <p class="proof"><span>근거</span> <span id="poc-openproof"></span></p>
+
+    <a class="cue" href="#bomb">천기 읽기 <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <!-- ================= 二 · 천기팩폭 ================= -->
+  <section class="sect bomb" id="bomb" aria-labelledby="title-bomb">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">二</span> 천기팩폭</p>
+      <h2 id="title-bomb">냥도사가 할 말이 있단다</h2>
+    </header>
+
+    <div class="bomb__body">
+      <span class="chop" aria-hidden="true">天機<br>直言</span>
+      <blockquote><p id="poc-bomb">—</p></blockquote>
+    </div>
+
+    <p class="bomb__plain" id="poc-bomb-basis"></p>
+
+    <p class="proof"><span>근거</span> <span id="poc-bombproof"></span></p>
+  </section>
+
+  <!-- ================= 三 · 대표 성향 3 ================= -->
+  <section class="sect traits" id="traits" aria-labelledby="title-traits">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">三</span> 타고난 결</p>
+      <h2 id="title-traits">대표 성향 핵심 3</h2>
+      <p class="sechead__sub">엔진이 고른 문장 세 개예요. 각 문장이 어떤 판정(Finding)으로 선택됐는지 함께 적었습니다.</p>
+    </header>
+    <div id="poc-traits"></div>
+  </section>
+
+  <!-- ================= 四 · 결과 카드 ================= -->
+  <section class="sect share" id="share" aria-labelledby="title-share">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">四</span> 결과 카드</p>
+      <h2 id="title-share">한 장에 담기</h2>
+      <p class="sechead__sub">카드의 이름·제목·팩폭·꼬리표·오행 막대가 모두 같은 분석 결과에서 나옵니다. 이름·생년월일은 카드에 들어가지 않아요.</p>
+    </header>
+
+    <div class="share__grid">
+      <figure class="share__preview">
+        <canvas id="card" width="432" height="768" role="img" aria-label="결과 카드 미리보기"></canvas>
+      </figure>
+      <div class="share__ctrl">
+        <label for="fmt">카드 비율</label>
+        <div class="seg" role="group" aria-label="카드 비율 선택" id="fmt">
+          <button type="button" class="seg__btn is-on" data-size="1920" aria-pressed="true">9:16 스토리</button>
+          <button type="button" class="seg__btn" data-size="1080" aria-pressed="false">1:1 카톡</button>
+        </div>
+        <a id="save" class="save" href="#" download="냥도사의천기누설.png">PNG로 저장 <span aria-hidden="true">↓</span></a>
+        <p class="hint">저장 메뉴가 안 보이면 카드를 길게 눌러 ‘사진에 저장’을 골라 주세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 五 · 명식·오행 ================= -->
+  <section class="sect chart" id="chart" aria-labelledby="title-chart">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">五</span> 사주명식 · 오행 분포</p>
+      <h2 id="title-chart">네 기둥과 다섯 기운</h2>
+      <p class="sechead__sub">엔진이 계산한 값이에요. 시주를 모르면 여섯 글자로 계산하고 그 사실을 표시합니다.</p>
+    </header>
+
+    <p class="chart__line" id="poc-chartline">—</p>
+
+    <details class="fold" open>
+      <summary>명식 펼쳐 보기 <span class="fold__hint">표 · 오행 분포 · 상생도</span></summary>
+
+      <div class="pillars" id="poc-pillars" role="table" aria-label="사주명식 네 기둥"></div>
+      <p class="chart__cap" id="poc-chartcap"></p>
+
+      <h3 class="sub">오행 분포</h3>
+      <div class="obar" id="poc-obar" role="img"></div>
+      <ul class="obar__legend" id="poc-legend"></ul>
+
+      <h3 class="sub">상생 · 상극의 자리</h3>
+      <div class="penta"><svg id="poc-penta" viewBox="28 28 224 212" role="img"></svg></div>
+      <p class="chart__note" id="poc-pentanote"></p>
+      <p class="chart__note" id="poc-weightnote"></p>
+      <p class="chart__note" id="poc-chartnote"></p>
+    </details>
+  </section>
+
+  <!-- ================= 六 · 운세 맛보기 ================= -->
+  <section class="sect teaser" id="teaser" aria-labelledby="title-teaser">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">六</span> 운세 맛보기</p>
+      <h2 id="title-teaser">올해와 내년, 엔진이 아는 만큼</h2>
+      <p class="sechead__sub">대운·세운의 간지와 십성까지가 엔진이 계산하는 범위예요. 각 영역 문장은 첫 문장만 보여 주고 나머지는 아래 일곱 장에 이어집니다.</p>
+    </header>
+
+    <article class="year">
+      <p class="year__tag" id="poc-yeartag">—</p>
+      <p id="poc-yearbody">—</p>
+      <p class="proof"><span>근거</span> <span id="poc-yearproof"></span></p>
+    </article>
+
+    <ul class="previews" id="poc-previews"></ul>
+  </section>
+
+  <!-- ================= 七 · 유료 상세 ================= -->
+  <section class="sect sealed" id="sealed" aria-labelledby="title-sealed">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">七</span> 봉인된 천기</p>
+      <h2 id="title-sealed">엔진이 만든 장과 만들지 못한 장</h2>
+      <p class="sechead__sub">같은 분석 결과로 조립한 장과, 엔진에 재료가 없어 비워 둔 장을 구분해 두었어요. 비워 둔 장은 새로 창작하지 않았습니다.</p>
+    </header>
+
+    <div class="sealbox" id="sealbox">
+      <span class="wax" aria-hidden="true">封</span>
+      <p class="sealbox__lead">연동 확인용 봉인</p>
+      <ol class="sealbox__list" id="poc-seallist"></ol>
+      <button type="button" class="cta" id="open-pay">일곱 장 열기 (시연)</button>
+      <p class="sealbox__note">이 페이지에서는 결제가 일어나지 않아요. 눌러서 열리는 화면만 확인해 주세요.</p>
+    </div>
+
+    <div class="paid" id="paid" hidden>
+      <p class="paid__head"><span class="tag">열림</span> 엔진이 만든 장과 비워 둔 장이 함께 있어요. 접힌 장은 눌러서 펼쳐 주세요.</p>
+      <div id="poc-paid"></div>
+    </div>
+  </section>
+
+  <!-- ================= 八 · 인연 궤도 ================= -->
+  <section class="sect orbit" id="orbit" aria-labelledby="title-orbit">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">八</span> 관계 지도</p>
+      <h2 id="title-orbit">내 주변 인연 궤도</h2>
+      <p class="sechead__sub">궤도는 두 사람의 명식이 있어야 계산돼요. 아래에 상대 생년월일을 넣으면 엔진의 관계 판정으로 한 명만 올려 봅니다.</p>
+    </header>
+
+    <form class="poc-form" id="poc-partner" aria-label="상대 생년월일 입력">
+      <p class="poc-form__row">
+        <label>상대 이름 <input id="p-name" type="text" value="유진" maxlength="12" autocomplete="off"></label>
+        <label>생년월일 <input id="p-date" type="date" value="1992-04-03"></label>
+        <label>시 <select id="p-hour"><option value="">모름</option><option value="6">오시</option><option value="9">유시</option><option value="1">축시</option><option value="3">묘시</option><option value="8">신시</option></select></label>
+        <label>성별 <select id="p-gender"><option value="여성">여성</option><option value="남성">남성</option></select></label>
+      </p>
+      <p class="poc-form__row"><button type="submit" class="seg__btn is-on">궤도에 올리기</button></p>
+    </form>
+
+    <div class="orbit__stage" id="poc-orbit-stage" hidden>
+      <svg class="orbit__rings" viewBox="0 0 300 300" aria-hidden="true">
+        <circle cx="150" cy="150" r="46"/><circle cx="150" cy="150" r="92"/><circle cx="150" cy="150" r="136"/>
+      </svg>
+      <button type="button" class="node node--me" id="poc-node-me" style="--x:50%;--y:50%"><b>나</b><small></small></button>
+      <button type="button" class="node node--top" id="poc-node-you" style="--x:50%;--y:19.3%"><b>상대</b><small></small></button>
+    </div>
+    <p class="orbit__line" id="poc-orbit-line">아직 상대를 올리지 않았어요. 엔진은 두 명식이 있어야 관계를 판정합니다.</p>
+    <p class="proof"><span>근거</span> <span id="poc-orbitproof">관계 판정 = 일간 오행 생극 + 일지 합·충 (제품 규약)</span></p>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__seal"><svg aria-hidden="true"><use href="#emblem"/></svg>냥도사의 천기누설 · 엔진 연동 확인</p>
+    <p id="poc-footmeta">—</p>
+    <p>이 페이지는 내부 검증용이에요. 엔진: nyang-saju 운영 엔진(manseryeok 1.3.0 · natal/2.3) 그대로. v1.3 화면(main)은 이 브랜치에서 건드리지 않았어요.</p>
+    <p class="foot__links"><a href="../?v=1.3">v1.3 화면 보기<span aria-hidden="true"> ↗</span></a><a href="https://m-vanta.github.io/nyang-saju/">실제 서비스 보기<span aria-hidden="true"> ↗</span></a></p>
+  </footer>
+</main>
+
+<div class="dock" id="dock" hidden><a class="dock__btn" href="#sealed"><span>일곱 장</span> 엔진 결과 열기</a></div>
+
+<div class="modal" id="pay" hidden role="dialog" aria-modal="true" aria-labelledby="pay-title" aria-describedby="pay-desc">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__sheet">
+    <p class="modal__kicker">시연</p>
+    <h2 id="pay-title">일곱 장을 열어요</h2>
+    <p id="pay-desc" class="modal__desc">엔진이 조립한 장과, 재료가 없어 비워 둔 장이 함께 열립니다.</p>
+    <ul class="modal__list" id="poc-modallist"></ul>
+    <p class="modal__warn">이 화면은 결제 기능이 없는 시연이에요. 버튼을 눌러도 돈이 나가지 않아요.</p>
+    <div class="modal__btns">
+      <button type="button" class="cta" id="do-pay">열기 (시연)</button>
+      <button type="button" class="ghost" data-close>다음에 볼게요</button>
+    </div>
+  </div>
+</div>
+
+<script src="engine/manseryeok.js"></script>
+<script src="engine/tables.js"></script>
+<script src="engine/chart.js"></script>
+<script src="engine/analysis.js"></script>
+<script src="engine/period.js"></script>
+<script src="engine/findings.js"></script>
+<script src="engine/copy.js"></script>
+<script src="engine/paid-strings.js"></script>
+<script src="engine/free.js"></script>
+<script src="engine/paid.js"></script>
+<script src="engine/select.js"></script>
+<script src="poc.js"></script>
+</body>
+</html>
