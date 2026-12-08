@@ -1,34 +1,438 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow,noarchive"><meta name="theme-color" content="#ffffff"><title>태산냥 · 냥도사의 천기누설</title><link rel="stylesheet" href="book.css?v=1.2"></head><body>
-<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="emblem" viewBox="0 0 100 100">
-      <g fill="#1E1A17">
-        <ellipse cx="50" cy="22" rx="15" ry="17" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(45 50 50)" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(90 50 50)" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(135 50 50)" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(180 50 50)" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(225 50 50)" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(270 50 50)" />
-        <ellipse cx="50" cy="22" rx="15" ry="17" transform="rotate(315 50 50)" />
-      </g>
-      <circle cx="50" cy="50" r="9" fill="#F5EFE2" />
-    </symbol>
-<symbol id="plum-center" viewBox="0 0 64 64">
-      <g fill="#1E1A17">
-        <circle cx="32" cy="16" r="6" /><circle cx="47" cy="27" r="6" /><circle cx="41" cy="44" r="6" />
-        <circle cx="23" cy="44" r="6" /><circle cx="17" cy="27" r="6" />
-      </g>
-      <circle cx="32" cy="32" r="4.4" fill="#C73E2C" />
-    </symbol>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#FBF7EC">
+<title>냥도사의 천기누설 · 결과 화면 프리뷰 1.3</title>
+<meta name="description" content="냥도사의 천기누설 결과 화면 디자인 검토용 프리뷰 1.3 — 팔자 고양이부터 인연 궤도까지 여덟 장을 한 번에 이어 읽는 모바일 화면.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Paperlogy-4Regular.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="fonts/Paperlogy-8ExtraBold.woff2">
+<link rel="preload" as="image" href="assets/scene-wu-mountain.webp">
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="preview.css?v=1.3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23F5EFE2'/%3E%3Cg fill='none' stroke='%231E1A17' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 30 L12 14 L26 21'/%3E%3Cpath d='M48 30 L52 14 L38 21'/%3E%3Cpath d='M14 32c0 11 8 18 18 18s18-7 18-18c0-8-8-13-18-13s-18 5-18 13z'/%3E%3Cpath d='M24 30c2-3 5-3 7 0'/%3E%3Cpath d='M33 30c2-3 5-3 7 0'/%3E%3Cpath d='M32 37l-2 2h4z' fill='%23C73E2C' stroke='none'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- ============  공용 심볼  ============ -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="emblem" viewBox="0 0 100 100">
+    <g fill="currentColor">
+      <ellipse cx="50" cy="23" rx="14" ry="16"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(45 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(90 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(135 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(225 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(270 50 50)"/>
+      <ellipse cx="50" cy="23" rx="14" ry="16" transform="rotate(315 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="8" fill="#FBF7EC"/>
+  </symbol>
+  <symbol id="plum" viewBox="0 0 64 64">
+    <g fill="currentColor">
+      <circle cx="32" cy="15" r="7"/><circle cx="48" cy="27" r="7"/><circle cx="42" cy="46" r="7"/>
+      <circle cx="22" cy="46" r="7"/><circle cx="16" cy="27" r="7"/>
+    </g>
+    <circle cx="32" cy="32" r="4.6" fill="#FBF7EC"/>
+  </symbol>
 </svg>
-<div class="read-progress" aria-hidden="true"><span></span></div><main><i class="line"></i><i class="line fine"></i>
-<header><svg aria-hidden="true"><use href="#emblem"/></svg><strong>냥도사의<br>천기누설</strong><b class="mark">천기</b><a href="#traits">풀이 읽기 ↓</a></header>
-<section class="opening"><p class="notice">디자인 시연용 예시이며 실제 개인의 사주 풀이가 아닙니다.</p><div class="folio"><span>팔자 고양이 · 시연용 예시</span><b>五 / 十</b></div><div class="plate"><img src="scene.webp" alt="산봉우리와 구름 앞에 서 있는 태산냥"><div class="spine"><span>戊土</span><b>태산냥</b><small>큰 산</small></div></div><div class="caption"><span>팔자 05</span><span>산 같은 버팀 · 말보다 행동</span></div><h1>남의 말을 담아도<br> 제 길은 스스로 정해요</h1></section>
-<section class="oracle"><span class="chop">天機<br>直言</span><div><small>냥도사의 천기팩폭</small><h2><span class="ink-emphasis">끄덕인 건 귀였지,<br> 마음은 아니었구나.</span></h2><p>“들을 만큼 들었다고 네 답까지 정해진 건 아니다.”</p></div></section>
-<section id="traits"><div class="folio"><span>타고난 결</span><svg aria-hidden="true"><use href="#plum-center"/></svg></div><h2>대표 성향 핵심 3</h2>
-<article><small>01　겉과 속</small><h3>잘 듣는 얼굴에도 기준이 있어요</h3><div class="duo"><div><small>겉에서 보면</small><strong>끝까지 듣는 사람</strong></div><div><small>마음속에서는</small><strong>이유를 고르는 사람</strong></div></div><p>친구가 주말 계획을 신나게 설명하면 태산냥은 먼저 고개를 끄덕여요. 바로 찬성한다는 뜻은 아니에요. 어디가 좋은지보다 친구가 왜 거길 가고 싶은지 듣고 있어요.</p><aside><img src="master.webp" alt="냥도사"><p>“네 귀는 문을 열어 줬는데, 저쪽은 벌써 짐을 풀었구나.”</p></aside><details><summary>같은 장면을 친구 쪽에서 보면</summary><p>친구는 한참 뒤에야 나온 “나는 다른 곳이 좋아”라는 말을 변심처럼 들어요. 태산냥에겐 이제야 처음 내놓은 대답인데 말이에요.</p></details></article>
-<article><small>02　나를 움직이는 것</small><h3>같은 제안도 이유가 들리면 달라져요</h3><dl><div><dt>“그냥 일찍 가자.”</dt><dd>마음이 더뎌요</dd></div><div><dt>“한적할 때 걷고 싶어.”</dt><dd>먼저 길을 찾아요</dd></div></dl><p>아침에 약한 건 두 경우 다 같아요. 그런데 빈 산책길을 나란히 걷는 장면이 떠오르면, 남이 정한 출발 시간이 자기 선택이 돼요.</p></article>
-<article><small>03　생각과 감정</small><h3>대답은 끝났는데 장면은 남아요</h3><ol><li>표정을 살펴요</li><li>대화를 되짚어요</li><li>뒤늦게 물어요</li></ol><p>헤어질 때 친구의 웃음이 조금 짧았어요. 집에 오는 길엔 갈 곳보다 말을 꺼낸 순간이 더 선명해요. “아까 내 말이 갑작스러웠어?” 태산냥의 걱정은 그렇게 다음 대화의 첫마디가 돼요.</p></article></section>
-<section id="sharing"><small>결과 카드</small><h2>태산냥을 한 장에 담기</h2><div class="share"><figure><img id="card" alt="태산냥 공유 카드 미리보기"></figure><div><label for="format">카드 비율</label><select id="format"><option value="1920">스토리 · 9:16</option><option value="1080">정사각 · 1:1</option></select><a id="save" download="태산냥.png">PNG 저장 ↓</a><p>저장 메뉴가 보이지 않으면 카드를 길게 눌러 보세요.</p></div></div></section>
-<details class="chart"><summary>예시 명식 · 오행 분포</summary><p>己卯　丙子　戊午　戊午</p><div class="bar"></div><p>목 1　화 3　토 3　금 0　수 1</p></details>
-<section id="sealed"><small>냥도사가 덮어 둔 천기</small><b class="wax">封</b><h2>봉인된 비급</h2><p>구성 미리보기 · 결제 기능 없음</p><p>천기팩폭 심층 풀이 · 성향 상세</p><p>반복되는 인생 패턴</p><p>나만의 천기부적 이미지</p></section><footer>시연용 예시 · 실제 개인 사주 분석 결과가 아닙니다<br>제 1.2 판　/　2026.12.08</footer></main>
-<div id="dock" hidden><a href="#sealed">봉인된 풀이 미리보기　↓</a></div><script src="book.js?v=1.2"></script></body></html>
+
+<!-- ============  먹선 이중 프레임 (화면에 고정)  ============ -->
+<div class="frame" aria-hidden="true"><i class="frame__outer"></i><i class="frame__inner"></i></div>
+<div class="readbar" aria-hidden="true"><span id="readbar"></span></div>
+
+<main>
+
+  <header class="masthead">
+    <svg class="masthead__mark" aria-hidden="true"><use href="#emblem"/></svg>
+    <p class="masthead__brand">냥도사의 천기누설<small>결과 화면 · 제 1.3 판</small></p>
+    <span class="seal seal--head" aria-label="천기 인장">天機</span>
+  </header>
+
+  <p class="notice">디자인 검토용 시연 화면이에요. 실제 개인의 사주 풀이가 아니고, 결제도 일어나지 않아요.</p>
+
+  <!-- ================= 一 · 팔자 고양이 ================= -->
+  <section class="opening" id="opening" aria-labelledby="title-opening">
+    <p class="folio"><span>팔자 고양이 · 시연용 예시</span><b>戊土</b></p>
+
+    <figure class="plate">
+      <img src="assets/scene-wu-mountain.webp" width="900" height="1125" alt="산과 소나무, 구름을 배경으로 바위 위에 서 있는 태산냥">
+      <figcaption><span>팔자 05 · 큰 산</span><span>말보다 행동</span></figcaption>
+    </figure>
+
+    <p class="catname">태산냥 <span>戊土 · 큰 산</span></p>
+    <h1 id="title-opening">남의 말은 담아도,<br><span class="inkmark">제 길은 스스로 정해요</span></h1>
+    <p class="lead">여덟 글자 가운데 흙이 넷, 그중 같은 무토가 세 번 나왔어요. 그래서 이 사람의 고민은 재능이 아니라 <b>속도</b>에서 생겨요. 남이 정한 속도에 맞추려다 지치는 자리가 늘 있어요.</p>
+
+    <ul class="chips" aria-label="이 명식의 요약">
+      <li>일간 무토</li><li>비견 3</li><li>편관 1</li><li>식신 1</li>
+    </ul>
+
+    <a class="cue" href="#bomb">천기 읽기 <span aria-hidden="true">↓</span></a>
+  </section>
+
+  <!-- ================= 二 · 천기팩폭 ================= -->
+  <section class="sect bomb" id="bomb" aria-labelledby="title-bomb">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">二</span> 천기팩폭</p>
+      <h2 id="title-bomb">냥도사가 할 말이 있단다</h2>
+    </header>
+
+    <div class="bomb__body">
+      <span class="chop" aria-hidden="true">天機<br>直言</span>
+      <blockquote>
+        <p>“끄덕인 건 귀였지,<br>마음은 아니었구나.”</p>
+      </blockquote>
+    </div>
+
+    <p class="bomb__say"><img class="bomb__cat" src="assets/cat-hero-ink.webp" width="1100" height="1100" alt="붓과 화투 패를 든 냥도사" loading="lazy">인간들은 고개 끄덕이는 걸 다 ‘좋다’는 뜻으로 읽는다. 너는 들은 걸 안에서 한 번 걸러 내는 중이었을 뿐인데, 저들은 벌써 짐을 풀었더라. ‘알겠어’와 ‘그렇게 하자’를 같은 말로 쓰는 바람에 생긴 오해야.</p>
+
+    <p class="bomb__plain">태산냥은 말을 끊지 않아요. 대신 듣는 동안에도 ‘이게 나한테 맞나’를 계속 재고 있거든요. 그래서 대답이 늦고, 늦은 대답은 변심처럼 읽혀요. <b>들은 것</b>과 <b>정한 것</b>을 한 문장씩 나눠 말해 보면 그 오해가 줄어요.</p>
+
+    <p class="proof"><span>근거</span> 무토 일간 · 비견 3(무토 세 글자) · 편관 1</p>
+  </section>
+
+  <!-- ================= 三 · 대표 성향 3 ================= -->
+  <section class="sect traits" id="traits" aria-labelledby="title-traits">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">三</span> 타고난 결</p>
+      <h2 id="title-traits">대표 성향 핵심 3</h2>
+      <p class="sechead__sub">일간과 오행 분포, 십성에서 가장 크게 도는 세 가지만 뽑았어요.</p>
+    </header>
+
+    <article class="trait">
+      <p class="trait__top"><b>01</b><span>겉과 속</span><em>무토 일간 · 비견 3</em></p>
+      <h3>잘 듣는 얼굴에도 기준이 있어요</h3>
+      <div class="duo">
+        <div><small>겉에서 보면</small><strong>끝까지 듣는 사람</strong></div>
+        <div><small>마음속에서는</small><strong>이유를 고르는 사람</strong></div>
+      </div>
+      <p>친구가 주말 계획을 신나게 설명하면 태산냥은 먼저 고개를 끄덕여요. 찬성이라서가 아니라, 어디가 좋은지보다 왜 거기에 가고 싶은지를 먼저 듣고 있거든요. 여덟 글자에 같은 무토가 셋이라 받아들이는 문은 넓은데, 결정을 내리는 문은 좁아요. 그래서 “좋아”가 나오기까지 남보다 시간이 걸려요.</p>
+      <aside>
+        <svg aria-hidden="true"><use href="#plum"/></svg>
+        <p>“네 귀는 문을 열어 줬는데, 저쪽은 벌써 짐을 풀었구나.”</p>
+      </aside>
+      <details>
+        <summary>같은 장면을 친구 쪽에서 보면</summary>
+        <p>친구는 한참 뒤에 나온 “나는 다른 곳이 좋아”를 변심으로 들어요. 태산냥에게는 이제야 처음 내놓은 대답인데 말이에요. 그 시간 차이를 설명해 주지 않으면, 두 사람은 같은 대화를 다르게 기억해요.</p>
+      </details>
+    </article>
+
+    <article class="trait">
+      <p class="trait__top"><b>02</b><span>나를 움직이는 것</span><em>편관 1 · 정재 1</em></p>
+      <h3>같은 부탁도 이유가 들리면 달라져요</h3>
+      <dl class="trigger">
+        <div><dt>“이번 주 안에 끝내 줘.”</dt><dd>손이 더뎌져요</dd></div>
+        <div><dt>“이게 늦으면 다음 단계가 밀려.”</dt><dd>먼저 시간을 잡아요</dd></div>
+      </dl>
+      <p>편관이 하나 있는데 월간에 서 있어요. 규칙과 책임이 바깥일 쪽에 붙어 있다는 뜻이에요. 그래서 시킨 일은 해내는데, 이유가 빠진 지시에는 몸이 잘 안 따라와요. 게을러서가 아니라, 이 사람은 목적이 보여야 힘이 나는 구조예요.</p>
+      <details>
+        <summary>편관과 정관은 어떻게 다른가요</summary>
+        <p>편관은 나를 조이는 힘, 정관은 나를 세워 주는 힘이에요. 이 명식은 편관이 하나뿐이라 조이는 자리가 좁고, 그 한 자리에서만 힘이 세게 나와요. 그래서 압박이 걸린 일은 잘하는데, 압박이 없는 일은 시작이 느려요.</p>
+      </details>
+    </article>
+
+    <article class="trait">
+      <p class="trait__top"><b>03</b><span>생각과 감정</span><em>식신 1 · 정인 1</em></p>
+      <h3>대답은 끝났는데 장면은 남아요</h3>
+      <ol class="steps">
+        <li>표정을 살펴요</li>
+        <li>대화를 되짚어요</li>
+        <li>하루 뒤에 물어요</li>
+      </ol>
+      <p>일지에 식신이 있어서 표현 자체는 분명해요. 다만 시지의 정인이 그 표현을 한 번 붙잡아요. 헤어질 때 친구 웃음이 조금 짧았던 것 같은 장면이 밤에 다시 올라오고, 다음 날 “어제 내 말이 갑작스러웠어?”라는 문장이 돼요. 태산냥의 진심은 대개 하루 늦게 도착해요.</p>
+      <details>
+        <summary>이 늦은 진심이 손해가 되는 자리</summary>
+        <p>일이든 관계든, 마음이 정해진 순간에 바로 말하지 않으면 상대는 다른 신호를 먼저 읽어요. 태산냥이 “생각해 볼게”라고 할 때 상대는 “싫다”로 듣는 자리가 많아요. 시간이 필요하면 필요하다고 말하는 편이 오해가 적어요.</p>
+      </details>
+    </article>
+  </section>
+
+  <!-- ================= 四 · 결과 카드 ================= -->
+  <section class="sect share" id="share" aria-labelledby="title-share">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">四</span> 결과 카드</p>
+      <h2 id="title-share">태산냥을 한 장에 담기</h2>
+      <p class="sechead__sub">스토리(9:16)와 카톡(1:1) 중에 골라 저장해요. 이름·생년월일·시간은 카드에 들어가지 않아요.</p>
+    </header>
+
+    <div class="share__grid">
+      <figure class="share__preview">
+        <canvas id="card" width="432" height="768" role="img" aria-label="태산냥 결과 카드 미리보기"></canvas>
+      </figure>
+      <div class="share__ctrl">
+        <label for="fmt">카드 비율</label>
+        <div class="seg" role="group" aria-label="카드 비율 선택">
+          <button type="button" class="seg__btn is-on" data-size="1920" aria-pressed="true">9:16 스토리</button>
+          <button type="button" class="seg__btn" data-size="1080" aria-pressed="false">1:1 카톡</button>
+        </div>
+        <a id="save" class="save" href="#" download="태산냥-냥도사의천기누설.png">PNG로 저장 <span aria-hidden="true">↓</span></a>
+        <p class="hint">저장 메뉴가 안 보이면 카드를 길게 눌러 ‘사진에 저장’을 골라 주세요.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 五 · 명식·오행 ================= -->
+  <section class="sect chart" id="chart" aria-labelledby="title-chart">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">五</span> 사주명식 · 오행 분포</p>
+      <h2 id="title-chart">여덟 글자와 다섯 기운</h2>
+      <p class="sechead__sub">일간 무토를 가운데 두고, 나머지 글자가 어떤 기운으로 받쳐 주는지 봐요.</p>
+    </header>
+
+    <p class="chart__line">일간 <b>무토</b> · 戊辰 甲子 戊申 戊午 · 木1 火1 土4 金1 水1</p>
+
+    <details class="fold">
+      <summary>명식 펼쳐 보기 <span class="fold__hint">표 · 오행 분포 · 상생도</span></summary>
+
+      <div class="pillars" role="table" aria-label="사주명식 네 기둥">
+        <div class="pillar pillar--me" role="row"><span role="columnheader">일주</span><b role="cell">戊</b><small>비견</small><b role="cell">申</b><small>식신</small><em>병(病)</em></div>
+        <div class="pillar" role="row"><span role="columnheader">월주</span><b role="cell">甲</b><small>편관</small><b role="cell">子</b><small>정재</small><em>태(胎)</em></div>
+        <div class="pillar" role="row"><span role="columnheader">년주</span><b role="cell">戊</b><small>비견</small><b role="cell">辰</b><small>비견</small><em>관대</em></div>
+        <div class="pillar" role="row"><span role="columnheader">시주</span><b role="cell">戊</b><small>비견</small><b role="cell">午</b><small>정인</small><em>제왕</em></div>
+      </div>
+      <p class="chart__cap">읽는 순서는 왼쪽부터 <b><span class="nb">일주 →</span> <span class="nb">월주 →</span> <span class="nb">년주 →</span> 시주</b>. 일간(戊)이 태산냥 자신이고, 나머지 일곱 글자가 그 주변을 채워요.</p>
+
+      <h3 class="sub">오행 분포</h3>
+      <div class="obar" role="img" aria-label="목 1개 12.5퍼센트, 화 1개 12.5퍼센트, 토 4개 50퍼센트, 금 1개 12.5퍼센트, 수 1개 12.5퍼센트">
+        <i style="flex:1;background:#26694E"></i><i style="flex:1;background:#C93B2B"></i>
+        <i style="flex:4;background:#C98821"></i><i style="flex:1;background:#8C867C"></i><i style="flex:1;background:#1D2228"></i>
+      </div>
+      <ul class="obar__legend">
+        <li><i style="background:#26694E"></i>木 목 <b>1개</b><span>12.5%</span></li>
+        <li><i style="background:#C93B2B"></i>火 화 <b>1개</b><span>12.5%</span></li>
+        <li><i style="background:#C98821"></i>土 토 <b>4개</b><span>50%</span></li>
+        <li><i style="background:#8C867C"></i>金 금 <b>1개</b><span>12.5%</span></li>
+        <li><i style="background:#1D2228"></i>水 수 <b>1개</b><span>12.5%</span></li>
+      </ul>
+
+      <h3 class="sub">상생 · 상극의 자리</h3>
+      <div class="penta">
+        <svg viewBox="28 28 224 212" role="img" aria-label="오행 상생 순환도. 목에서 화, 화에서 토, 토에서 금, 금에서 수, 수에서 목으로 도는 화살표와 상극 관계가 함께 그려져 있어요.">
+          <defs><marker id="arw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#A9865A"/></marker></defs>
+<line x1="147.1" y1="75.9" x2="184.6" y2="191.3" class="geuk"/>
+<line x1="205.1" y1="128.3" x2="106.9" y2="199.7" class="geuk"/>
+<line x1="173.1" y1="199.7" x2="74.9" y2="128.3" class="geuk"/>
+<line x1="95.4" y1="191.3" x2="132.9" y2="75.9" class="geuk"/>
+<line x1="79.3" y1="114.8" x2="200.7" y2="114.8" class="geuk"/>
+<line x1="160.2" y1="68.7" x2="200.2" y2="97.8" class="saeng" marker-end="url(#arw)"/>
+<line x1="216.0" y1="138.6" x2="200.7" y2="185.6" class="saeng" marker-end="url(#arw)"/>
+<line x1="166.7" y1="213.2" x2="117.3" y2="213.2" class="saeng" marker-end="url(#arw)"/>
+<line x1="80.5" y1="189.4" x2="65.3" y2="142.4" class="saeng" marker-end="url(#arw)"/>
+<line x1="76.5" y1="100.1" x2="116.5" y2="71.0" class="saeng" marker-end="url(#arw)"/>
+<g><circle cx="140.0" cy="54.0" r="21" fill="#26694E" fill-opacity="0.1" stroke="#26694E" stroke-width="1.4"/><text x="140.0" y="53.0" text-anchor="middle" class="hn" style="fill:#26694E">木</text><text x="140.0" y="69.0" text-anchor="middle" class="cn" style="fill:#26694E">1개</text></g>
+<g><circle cx="223.7" cy="114.8" r="21" fill="#C93B2B" fill-opacity="0.1" stroke="#C93B2B" stroke-width="1.4"/><text x="223.7" y="113.8" text-anchor="middle" class="hn" style="fill:#C93B2B">火</text><text x="223.7" y="129.8" text-anchor="middle" class="cn" style="fill:#C93B2B">1개</text></g>
+<g><circle cx="191.7" cy="213.2" r="21" fill="#C98821" fill-opacity="0.2" stroke="#C98821" stroke-width="2.2"/><text x="191.7" y="212.2" text-anchor="middle" class="hn" style="fill:#C98821">土</text><text x="191.7" y="228.2" text-anchor="middle" class="cn" style="fill:#C98821">4개</text></g>
+<g><circle cx="88.3" cy="213.2" r="21" fill="#8C867C" fill-opacity="0.1" stroke="#8C867C" stroke-width="1.4"/><text x="88.3" y="212.2" text-anchor="middle" class="hn" style="fill:#8C867C">金</text><text x="88.3" y="228.2" text-anchor="middle" class="cn" style="fill:#8C867C">1개</text></g>
+<g><circle cx="56.3" cy="114.8" r="21" fill="#1D2228" fill-opacity="0.1" stroke="#1D2228" stroke-width="1.4"/><text x="56.3" y="113.8" text-anchor="middle" class="hn" style="fill:#1D2228">水</text><text x="56.3" y="129.8" text-anchor="middle" class="cn" style="fill:#1D2228">1개</text></g>
+<text x="140" y="139" text-anchor="middle" class="cl">일간</text>
+<text x="140" y="159" text-anchor="middle" class="cl2">戊土</text>
+        </svg>
+      </div>
+      <p class="chart__note">실선은 상생(서로 낳아 주는 길), 점선은 상극(서로 누르는 길)이에요. 토가 넷으로 두꺼우니 상극의 선이 닿는 자리에서도 쉽게 무너지지 않아요.</p>
+      <p class="chart__note">여덟 글자를 같은 무게로 세었어요. 지장간의 무게까지 반영한 값은 상세 풀이에서 따로 다뤄요. 출생 정보는 시연용 예시(양력 1988.12.19 오시)예요.</p>
+    </details>
+  </section>
+
+  <!-- ================= 六 · 운세 맛보기 ================= -->
+  <section class="sect teaser" id="teaser" aria-labelledby="title-teaser">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">六</span> 운세 맛보기</p>
+      <h2 id="title-teaser">올해와 내년, 세 가지만</h2>
+      <p class="sechead__sub">전체 풀이를 열기 전에 맛만 보여 드려요. 문장은 여기서 끊기고, 나머지는 복채를 낸 뒤에 이어져요.</p>
+    </header>
+
+    <article class="year">
+      <p class="year__tag">2026 병오년 · 대운 경신</p>
+      <p>올해는 인성 두 글자가 들어와요. 새 판을 벌이기보다 이미 가진 것을 다듬을 때 결과가 남아요. 2023년부터 대운이 경신으로 바뀌어 식신이 두 번 서 있어서, 만들어 낸 것이 문서와 결과로 남는 구간이에요.</p>
+      <p class="proof"><span>근거</span> 2026 병오 · 편인·정인 / 대운 경신 34~43세(2023.01~2033.01)</p>
+    </article>
+
+    <ul class="previews">
+      <li>
+        <p class="previews__top"><b>연애운</b><span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.2 10.5V7.4a4.8 4.8 0 0 1 9.6 0v3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4.6" y="10.5" width="14.8" height="9.9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 14.2v2.6" stroke="currentColor" stroke-width="1.7"/></svg></span></p>
+        <p>마음을 정하기까지 시간이 걸리는 편이에요. 정관이 없고 편관이 하나라, 가까워지는 자리도 한 번에 하나씩 열려요.</p>
+        <p class="cut">시작이 느린 대신 시작하면 잘 안 흔들리는 사람이라…</p>
+        <p class="proof"><span>근거</span> 편관 1 · 정재 1</p>
+      </li>
+      <li>
+        <p class="previews__top"><b>재물운</b><span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.2 10.5V7.4a4.8 4.8 0 0 1 9.6 0v3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4.6" y="10.5" width="14.8" height="9.9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 14.2v2.6" stroke="currentColor" stroke-width="1.7"/></svg></span></p>
+        <p>정재가 월지에 있어서 들어오는 길은 꾸준한 쪽이에요. 크게 한 번에 버는 쪽보다 새는 곳을 막는 쪽이 잘 맞아요.</p>
+        <p class="cut">편재는 일지 지장간에 숨어 있어서, 뜻밖의 수입은…</p>
+        <p class="proof"><span>근거</span> 정재 1 · 일지 신금 지장간 편재</p>
+      </li>
+      <li>
+        <p class="previews__top"><b>직업운</b><span class="lock" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7.2 10.5V7.4a4.8 4.8 0 0 1 9.6 0v3.1" fill="none" stroke="currentColor" stroke-width="1.7"/><rect x="4.6" y="10.5" width="14.8" height="9.9" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 14.2v2.6" stroke="currentColor" stroke-width="1.7"/></svg></span></p>
+        <p>편관이 월간에 있어요. 규칙이 있는 자리에서 강하고, 기준을 세우는 일을 맡으면 오래 가요.</p>
+        <p class="cut">다만 이유가 빠진 지시를 받는 자리에서는…</p>
+        <p class="proof"><span>근거</span> 월간 갑목 편관 · 일지 식신</p>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ================= 七 · 유료 상세 ================= -->
+  <section class="sect sealed" id="sealed" aria-labelledby="title-sealed">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">七</span> 봉인된 천기</p>
+      <h2 id="title-sealed">복채를 내면 열리는 일곱 장</h2>
+      <p class="sechead__sub">무료로 본 세 가지만으로는 이 사람의 반복 패턴까지 닿지 못해요. 일곱 장을 이어 읽으면 앞의 문장들이 한 줄로 꿰여요.</p>
+    </header>
+
+    <div class="sealbox" id="sealbox">
+      <span class="wax" aria-hidden="true">封</span>
+      <p class="sealbox__lead">아직 봉인되어 있어요</p>
+      <ol class="sealbox__list">
+        <li><b>01</b> 타고난 기질과 성향</li>
+        <li><b>02</b> 돈과 일의 흐름</li>
+        <li><b>03</b> 질문에 대한 답 — 지금 자리를 옮겨도 될까</li>
+        <li><b>04</b> 올해와 내년 타이밍</li>
+        <li><b>보너스 01</b> 사람들이 보는 나의 시선</li>
+        <li><b>보너스 02</b> 가까워질 때 · 곁에 둘 기운과 피할 기운</li>
+        <li><b>보너스 03</b> 내 주변 인연 궤도</li>
+      </ol>
+      <button type="button" class="cta" id="open-pay">복채 1,900원 · 일곱 장 열기</button>
+      <p class="sealbox__note">이 프리뷰에서는 실제 결제가 일어나지 않아요. 눌러서 열리는 화면만 확인해 주세요.</p>
+    </div>
+
+    <div class="paid" id="paid" hidden>
+      <p class="paid__head"><span class="tag">열림</span> 일곱 장이 열렸어요. 접힌 장은 눌러서 펼쳐 주세요.</p>
+
+      <details class="entry" open>
+        <summary><b>01</b> 타고난 기질과 성향<em>일간 무토 · 비견 3 · 월지 정재</em></summary>
+        <p>무토는 흔들리지 않는 산이에요. 사람들이 이 사람에게 기대는 이유는 말을 잘해서가 아니라, 여기 있으면 판이 안 흔들릴 것 같아서예요. 다만 산은 스스로 걷지 않아요. 그래서 이 사람의 숙제는 ‘기다리는 것’과 ‘멈춰 있는 것’을 구분하는 일이에요. 기다림은 끝이 정해져 있고, 멈춤은 끝이 없어요.</p>
+        <p>같은 무토가 셋이라 자기 기준도 세 겹이에요. 그 기준에 맞는 자리에서는 남보다 두 배로 버티고, 안 맞는 자리에서도 두 배로 버텨요. 문제는 뒤쪽이에요. 버티는 힘이 곧 손해가 되는 순간을 알아채지 못하면, 오래 견딘 시간이 그대로 매몰 비용이 돼요. 한 해에 한 번은 “지금 버티는 게 남는 장사인가”를 종이에 적어 보면 좋아요.</p>
+        <p>월지에 정재가 있으니 사람을 대하는 태도도 정산에 가까워요. 받은 만큼 돌려주고, 준 만큼 기억해요. 그래서 무심한 사람으로 보이는데, 기억은 오래 해요. 이 결이 가까운 사람에게는 차갑게 닿을 수 있어요.</p>
+      </details>
+
+      <details class="entry">
+        <summary><b>02</b> 돈과 일의 흐름<em>정재 1 · 식신 1 · 지장간 편재</em></summary>
+        <p>정재가 월지에 있어요. 월지는 사회와 만나는 접점이라, 돈이 들어오는 길이 ‘꾸준히 쌓는 쪽’에 놓여 있다는 뜻이에요. 한 번에 크게 버는 쪽보다, 매달 같은 자리에서 같은 만큼 나오게 만드는 쪽이 이 사람에게 맞아요. 급하게 키운 수입은 이 사람 손에서 오래 못 가요.</p>
+        <p>편재는 일지 지장간에 숨어 있어요. 뜻밖의 수입은 새로 벌이는 일이 아니라, 하던 일의 옆구리에서 생겨요. 손으로 만드는 일, 설명하는 일, 중간에서 다리를 놓는 일이 그 옆구리예요. 식신이 일지에 있으니 만들고 말하는 것이 곧 돈의 통로예요. 재능을 팔지 말고, 재능으로 만든 결과물을 팔면 단가가 올라가요.</p>
+        <p>새는 곳은 사람 쪽이에요. 비견이 셋이라 ‘같이 하자’는 말에 약해요. 같이 벌인 돈의 몫을 처음에 정하지 않으면, 나중에 정하려는 순간 관계가 상해요. 시작 전에 한 장 적어 두는 습관이 이 사람의 재물운을 지켜요.</p>
+      </details>
+
+      <details class="entry">
+        <summary><b>03</b> 질문에 대한 답 — 지금 자리를 옮겨도 될까<em>편관 1(월간) · 대운 식신</em></summary>
+        <p>먼저 이 사람이 그 질문을 하는 이유부터 봐요. 편관이 월간에 서 있어서, 이 사람은 조여 주는 것이 있을 때 모양이 잡혀요. 편한 자리에 오래 있으면 힘이 빠지고, 마감과 기준이 있는 자리에서 실력이 나와요. 그래서 지금 자리가 편하게 느껴진다면, 그건 잘 맞는 게 아니라 조여 주는 것이 없다는 신호일 수 있어요.</p>
+        <p>2023년부터 대운이 경신으로 바뀌었어요. 식신이 두 번 서 있으니 ‘버티는 일’보다 ‘만들어 내는 일’에서 성과가 나는 구간이에요. 자리를 옮긴다면 옮기는 것 자체보다, 옮긴 자리에서 무엇을 만들 수 있는지가 남아요. 이름은 바뀌는데 만드는 게 없으면 1년 뒤 같은 질문을 다시 해요.</p>
+        <p>답을 정하는 기준은 세 가지로 좁혀 볼 수 있어요. ① 내가 만든 결과물이 남는 자리인가 ② 이유가 보이는 지시를 받는 자리인가 ③ 같은 기운(비견)이 셋이라 나와 비슷한 사람만 있는 자리는 아닌가. 세 번째가 특히 중요해요. 비슷한 사람만 있으면 편하지만, 편한 자리에서는 이 사람이 자라지 않아요.</p>
+      </details>
+
+      <details class="entry">
+        <summary><b>04</b> 올해와 내년 타이밍<em>2026 병오(편인·정인) · 2027 정미(정인·겁재)</em></summary>
+        <p>2026년은 병오 세운으로 인성 두 글자가 들어와요. 인성은 배움과 뒷배예요. 새 판을 벌이기보다 이미 가진 것을 다듬을 때 결과가 남아요. 대운의 식신과 세운의 인성이 만나면 ‘만든 것을 문서로 남기는 일’이 특히 잘 풀려요. 올해 안에 정리해 두면 내년에 그 문서가 사람을 데려와요.</p>
+        <p>2027년 2월 4일 입춘부터는 정미 세운이에요. 정인에 겁재가 붙어서, 배운 것을 나눌 사람이 생기는 해예요. 다만 겁재는 내 몫을 나눠야 하는 자리라, 같이 하는 일의 몫을 처음에 정해 두지 않으면 나중에 마음이 상해요. 나눌 사람이 생기는 건 좋은 일이지만, 나누는 비율은 감정이 아니라 종이에 적어 두는 게 이 사람에게 맞아요.</p>
+        <p>시기로 보면 봄(2~4월)에 결정하고, 여름(6~8월)에 만들고, 가을(9~11월)에 정리하는 흐름이 이 사람의 리듬과 잘 맞아요. 조급하게 앞당기면 여름에 지쳐요.</p>
+      </details>
+
+      <details class="entry">
+        <summary><b>보너스 01</b> 사람들이 보는 나의 시선<em>년주 무진 · 관대</em></summary>
+        <p>년주는 바깥에서 보이는 자리예요. 여기에 비견이 두 번 겹쳐 있어서, 처음 만난 자리에서 ‘말수는 적은데 중심이 있어 보인다’는 인상을 자주 줘요. 이 인상은 편해서 좋은데, 동시에 이 사람에게 ‘알아서 잘할 사람’이라는 기대를 얹어요. 그래서 도움을 먼저 제안받는 일이 드물어요.</p>
+        <p>관대는 힘이 자라나는 자리예요. 이 사람은 나이를 먹어도 새로 배우는 것에 대한 부담이 적어요. 대신 잘하는 것을 증명하는 데 시간을 쓰느라, 못하는 것을 드러내는 데는 인색해요. 그 인색함이 ‘저 사람은 다 알아서 한다’는 인상을 더 굳혀요.</p>
+      </details>
+
+      <details class="entry">
+        <summary><b>보너스 02</b> 가까워질 때 · 곁에 둘 기운과 피할 기운<em>정인 1(화) · 식신 1(금) · 편관 1(목)</em></summary>
+        <p>이 사람이 가까워지는 방식은 조용해요. 말보다 함께 있는 시간으로 신뢰를 쌓고, 한 번 가까워지면 오래 가요. 가까워지는 데 시간이 걸리는 대신, 멀어지는 데도 시간이 걸려요. 그래서 이미 멀어진 사이를 붙잡고 오래 앉아 있는 경우가 있어요.</p>
+        <p>곁에 두면 좋은 기운은 화(정인)예요. 말없이 뒷배가 되어 주는 사람, 이 사람이 만든 것을 먼저 알아봐 주는 사람이에요. 기운이 새는 자리는 목(편관)이에요. 조이는 사람과 오래 있으면 이 사람의 페이스가 먼저 무너져요. 미워할 필요는 없고, 만나는 횟수를 정해 두면 돼요.</p>
+      </details>
+
+      <details class="entry">
+        <summary><b>보너스 03</b> 내 주변 인연 궤도<em>아래 궤도 다섯 명 · 결 다섯 가지</em></summary>
+        <p>지금 궤도에는 다섯 명이 올라 있고, 다섯 결이 하나씩 있어요. 거울냥은 말이 통하지만 같이 가라앉기 쉬운 사이, 불꽃냥은 내가 불을 붙여 주는 사이, 충전냥은 만나고 나면 기운이 차는 사이, 동료냥은 내가 앞에서 끄는 사이, 티격태격냥은 부딪히지만 자극이 되는 사이예요.</p>
+        <p>이 중에서 부탁을 미뤄 둔 사람이 있다면 충전냥이에요. 부탁을 안 해서 끊기는 인연이 더 많아요. 반대로 비밀을 나누지 않는 게 좋은 쪽은 티격태격냥이에요. 미워할 필요는 없고, 거리만 정해 두면 돼요.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- ================= 八 · 인연 궤도 ================= -->
+  <section class="sect orbit" id="orbit" aria-labelledby="title-orbit">
+    <header class="sechead">
+      <p class="sechead__folio"><span aria-hidden="true">八</span> 관계 지도</p>
+      <h2 id="title-orbit">내 주변 인연 궤도</h2>
+      <p class="sechead__sub">친구의 생년월일을 넣으면 그 사람 사주까지 세워서, 나를 중심으로 어떤 결의 사이인지 궤도에 올려요.</p>
+    </header>
+
+    <p class="orbit__note">아직 친구를 올리지 않아 시연용 예시 다섯 명으로 그려 봤어요. 궤도의 이름을 누르면 그 사람과의 결이 한 줄로 나와요.</p>
+
+    <div class="orbit__stage">
+      <svg class="orbit__rings" viewBox="0 0 300 300" aria-hidden="true">
+        <circle cx="150" cy="150" r="46"/><circle cx="150" cy="150" r="92"/><circle cx="150" cy="150" r="136"/>
+      </svg>
+      <button type="button" class="node node--me" data-name="나" data-line="나 · 戊土 · 큰 산. 이 궤도의 중심이에요." style="--x:50%;--y:50%">
+        <img src="assets/face-wu.webp" width="120" height="120" alt="">
+        <b>나</b><small>戊土</small>
+      </button>
+      <button type="button" class="node node--top" data-name="유진" data-line="유진 · 같은 토 기운(戊↔戊). 말 안 해도 통해요. 다만 같이 가라앉으면 바닥까지 같이 내려가요." style="--x:50%;--y:19.3%">
+        <img src="assets/face-wu.webp" width="120" height="120" alt="">
+        <b>유진</b><small>거울냥</small>
+      </button>
+      <button type="button" class="node" data-name="소민" data-line="소민 · 내가 낳아 주는 금 기운(戊→庚). 옆에서 잘 크는데, 정작 내가 지칠 땐 못 알아채요." style="--x:79.2%;--y:40.5%">
+        <img src="assets/face-geng.webp" width="120" height="120" alt="">
+        <b>소민</b><small>불꽃냥</small>
+      </button>
+      <button type="button" class="node" data-name="하람" data-line="하람 · 戊癸 천간합. 내가 앞에서 끄는 사이예요. 옆에 있으면 자꾸 조언하게 돼요." style="--x:68%;--y:74.8%">
+        <img src="assets/face-gui.webp" width="120" height="120" alt="">
+        <b>하람</b><small>동료냥</small>
+      </button>
+      <button type="button" class="node" data-name="서우" data-line="서우 · 나를 살려 주는 화 기운(丁→戊). 부탁을 안 해서 끊기는 인연이 더 많아요. 이 사람에게는 부탁을 해도 돼요." style="--x:32%;--y:74.8%">
+        <img src="assets/face-ding.webp" width="120" height="120" alt="">
+        <b>서우</b><small>충전냥</small>
+      </button>
+      <button type="button" class="node" data-name="이든" data-line="이든 · 나를 누르는 목 기운(甲→戊). 미워할 필요는 없어요. 만나는 횟수만 정해 두면 돼요." style="--x:20.8%;--y:40.5%">
+        <img src="assets/face-jia.webp" width="120" height="120" alt="">
+        <b>이든</b><small>티격태격냥</small>
+      </button>
+    </div>
+
+    <p class="orbit__line" id="orbit-line" aria-live="polite">유진 · 같은 토 기운(戊↔戊). 말 안 해도 통해요. 다만 같이 가라앉으면 바닥까지 같이 내려가요.</p>
+
+    <h3 class="sub">다섯 가지 관계 결</h3>
+    <ul class="types">
+      <li><p><i style="background:#7D9376"></i>충전냥 <b>1명</b></p><span>얘기하고 나면 기운이 차는 사이</span><em>서우 · 丁 화 → 戊 토</em></li>
+      <li><p><i style="background:#C98821"></i>불꽃냥 <b>1명</b></p><span>내가 불을 붙여 주는 사이</span><em>소민 · 戊 토 → 庚 금</em></li>
+      <li><p><i style="background:#8C867C"></i>거울냥 <b>1명</b></p><span>같은 기운끼리 말이 통하는 사이</span><em>유진 · 戊 토 = 戊 토</em></li>
+      <li><p><i style="background:#26694E"></i>동료냥 <b>1명</b></p><span>내가 앞에서 끌고 가는 사이</span><em>하람 · 戊 토 ⇄ 癸 수</em></li>
+      <li><p><i style="background:#B23323"></i>티격태격냥 <b>1명</b></p><span>부딪히지만 자극이 되는 사이</span><em>이든 · 甲 목 → 戊 토</em></li>
+    </ul>
+
+    <p class="wip"><span class="tag tag--wip">준비 중</span> 친구 초대 링크는 이 프리뷰에 넣지 않았어요. 실제 서비스에서는 링크를 받은 친구가 자기 정보를 넣어 궤도에 오르는 방식이에요.</p>
+  </section>
+
+  <footer class="foot">
+    <p class="foot__seal"><svg aria-hidden="true"><use href="#emblem"/></svg>냥도사의 천기누설 · 제 1.3 판</p>
+    <p>디자인 검토용 프리뷰예요. 실제 개인의 사주 풀이가 아니고, 결제도 일어나지 않아요. 명식은 시연용 예시(양력 1988.12.19 오시)로 계산했어요.</p>
+    <p>이 판에 넣지 않은 것 — 친구 초대 링크, 천기부적 이미지, 실제 결제.</p>
+    <p class="foot__links"><a href="https://m-vanta.github.io/nyang-saju/">실제 서비스 보기<span aria-hidden="true"> ↗</span></a><a href="v12/">1.2 판 보기</a></p>
+  </footer>
+</main>
+
+<div class="dock" id="dock" hidden><a class="dock__btn" href="#sealed"><span>복채 1,900원</span> 일곱 장 열기</a></div>
+
+<div class="modal" id="pay" hidden role="dialog" aria-modal="true" aria-labelledby="pay-title" aria-describedby="pay-desc">
+  <div class="modal__backdrop" data-close></div>
+  <div class="modal__sheet">
+    <p class="modal__kicker">복채</p>
+    <h2 id="pay-title">1,900원으로 일곱 장을 열어요</h2>
+    <p id="pay-desc" class="modal__desc">무료로 본 세 가지에 이어서, 반복 패턴과 인연 궤도까지 한 번에 열려요.</p>
+    <ul class="modal__list">
+      <li>타고난 기질과 성향 · 돈과 일의 흐름</li>
+      <li>질문에 대한 답 · 올해와 내년 타이밍</li>
+      <li>보너스 세 장 — 시선, 곁에 둘 기운, 인연 궤도</li>
+    </ul>
+    <p class="modal__warn">이 화면은 결제 기능이 없는 시연이에요. 버튼을 눌러도 돈이 나가지 않고, 열린 화면만 보여 드려요.</p>
+    <div class="modal__btns">
+      <button type="button" class="cta" id="do-pay">결제하고 열기 (시연)</button>
+      <button type="button" class="ghost" data-close>다음에 볼게요</button>
+    </div>
+  </div>
+</div>
+
+<script src="preview.js?v=1.3" defer></script>
+</body>
+</html>
